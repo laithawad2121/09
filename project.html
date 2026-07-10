@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050805">
+  <title>Main WallPrint | Leistungsdetails</title>
+  <meta name="description" content="Details zu Main WallPrint Leistungen: Wanddruck, Akustikpaneele, Stoffbanner, Leinwanddrucke und Design-Erstellung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;650;750;850;950&family=Cairo:wght@500;650;750;850;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="project-page" id="top">
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="neon-orb orb-a" aria-hidden="true"></div>
+  <div class="neon-orb orb-b" aria-hidden="true"></div>
+
+  <header class="header">
+    <a class="brand" href="index.html#top" aria-label="Main WallPrint">
+      <img class="brand-logo-img" src="assets/img/main-wallprint-logo.png" alt="Main WallPrint">
+      <span class="brand-text"><strong>Main WallPrint</strong><small>Premium Wanddruck</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="index.html#services">Leistungen</a>
+      <a href="index.html#gallery">Arbeiten</a>
+      <a href="index.html#calculator">Kalkulator</a>
+      <a href="index.html#contact" class="nav-cta">Projekt starten</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-hero section">
+      <a class="project-visual" id="projectHeroArt" href="index.html#services" aria-label="Zurück zu den Leistungen"></a>
+      <div class="project-hero-copy reveal-on-scroll">
+        <p class="eyebrow"><span></span> <em id="projectCategory">Leistung</em></p>
+        <h1 id="projectTitle"></h1>
+        <p id="projectExcerpt"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="index.html#contact">Diese Leistung anfragen</a>
+          <a class="btn btn-ghost" href="index.html#calculator">Preis berechnen</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-details">
+      <div class="project-detail-panel reveal-on-scroll">
+        <span class="section-kicker">Details</span>
+        <h2 id="projectDetailTitle"></h2>
+        <div class="project-body" id="projectBody"></div>
+      </div>
+      <aside class="project-facts reveal-on-scroll" id="projectFacts"></aside>
+    </section>
+
+    <section class="section project-feature-section">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow"><span></span> Wichtig</p>
+        <h2>Was du bekommst.</h2>
+      </div>
+      <div class="project-features" id="projectFeatures"></div>
+    </section>
+
+    <section class="section project-process-section">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow"><span></span> Umsetzung</p>
+        <h2>Von der Idee zum fertigen Ergebnis.</h2>
+      </div>
+      <div class="project-process" id="projectProcess"></div>
+    </section>
+
+    <section class="section related-section">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow"><span></span> Weitere Leistungen</p>
+        <h2>Vielleicht passt auch das.</h2>
+      </div>
+      <div class="related-grid" id="projectRelated"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="assets/img/main-wallprint-logo.png" alt="Main WallPrint">
+      <p>Print & Design für Räume, die gesehen werden sollen.</p>
+    </div>
+    <div class="footer-links">
+      <a href="index.html#services">Leistungen</a>
+      <a href="index.html#gallery">Arbeiten</a>
+      <a href="index.html#contact">Kontakt</a>
+    </div>
+    <small>© <span id="year"></span> Main WallPrint. Alle Rechte vorbehalten.</small>
+  </footer>
+
+  <div class="sticky-cta" aria-label="Schnellzugriff">
+    <a href="index.html#calculator">Preis berechnen</a>
+    <a href="index.html#contact">Jetzt starten</a>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/project.js" defer></script>
+</body>
+</html>

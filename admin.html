@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Main WallPrint Admin Studio</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;650;750;850;950&family=Cairo:wght@500;650;750;850;950&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/admin.css" />
+  <link rel="icon" type="image/png" href="assets/img/main-wallprint-logo.png" />
+</head>
+<body class="admin-body admin-studio-body">
+  <div class="admin-login" id="adminLogin">
+    <div class="admin-login-card">
+      <img src="assets/img/main-wallprint-logo.png" alt="Main WallPrint Logo">
+      <p class="eyebrow">Admin Studio</p>
+      <h1>Website bearbeiten.</h1>
+      <label>Passwort
+        <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Passwort eingeben">
+      </label>
+      <button class="btn primary" id="adminLoginBtn" type="button">Einloggen</button>
+    </div>
+  </div>
+
+  <header class="admin-topbar">
+    <a class="admin-brand" href="index.html" target="_blank" aria-label="Website öffnen">
+      <img src="assets/img/main-wallprint-logo.png" alt="Main WallPrint">
+    </a>
+    <div class="admin-top-actions">
+      <button class="btn ghost" id="previewBtn" type="button">Vorschau</button>
+      <button class="btn primary" id="saveBtn" type="button">Speichern</button>
+      <button class="btn ghost" id="exportBtn" type="button">Export</button>
+    </div>
+  </header>
+
+  <main class="admin-studio">
+    <aside class="admin-nav">
+      <input id="adminSearch" type="search" placeholder="Suchen...">
+      <button class="active" data-tab="dashboard">Dashboard</button>
+      <button data-tab="structure">Struktur</button>
+      <button data-tab="texts">Texte</button>
+      <button data-tab="services">Leistungen</button>
+      <button data-tab="faq">FAQ</button>
+      <button data-tab="media">Medien</button>
+      <button data-tab="team">Team</button>
+      <button data-tab="tools">Preise</button>
+      <button data-tab="design">Design</button>
+      <button data-tab="contact">Kontakt</button>
+      <button data-tab="private">Interne Notizen</button>
+      <button data-tab="backup">Backup</button>
+    </aside>
+
+    <section class="admin-content">
+      <div class="admin-panel active" data-panel="dashboard">
+        <div class="panel-hero">
+          <p class="eyebrow">Dashboard</p>
+          <h2>Alles an einem Ort.</h2>
+          <p>Bearbeite Texte, Reihenfolge, Sichtbarkeit, Medien, Leistungen, FAQ, Team, Preislogik, Kontakt und Design.</p>
+        </div>
+        <div class="quick-grid">
+          <button data-jump="structure">Reihenfolge ändern</button>
+          <button data-jump="texts">Texte bearbeiten</button>
+          <button data-jump="services">Leistungen verwalten</button>
+          <button data-jump="media">Medien ändern</button>
+          <button data-jump="faq">FAQ verwalten</button>
+          <button data-jump="design">Design anpassen</button>
+        </div>
+      </div>
+
+      <div class="admin-panel" data-panel="structure">
+        <div class="panel-head"><p class="eyebrow">Drag & Drop</p><h2>Website-Struktur.</h2><p>Abschnitte verschieben, ausblenden oder mit den Pfeilen sortieren.</p></div>
+        <div id="sectionList" class="section-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="texts">
+        <div class="panel-head"><p class="eyebrow">Content</p><h2>Haupttexte.</h2><p>SEO, Überschriften, Introtexte und Button-Beschriftungen.</p></div>
+        <div id="textEditor" class="editor-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="services">
+        <div class="panel-head"><p class="eyebrow">Leistungen</p><h2>Servicekarten bearbeiten.</h2><p>Titel, Beschreibung, Link und optionaler Bildpfad.</p></div>
+        <div id="servicesEditor" class="cards-editor"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="faq">
+        <div class="panel-head"><p class="eyebrow">FAQ</p><h2>Fragen und Antworten.</h2><p>Fragen hinzufügen, sortieren oder löschen.</p></div>
+        <div class="panel-actions"><button class="btn primary" id="addFaqBtn" type="button">Frage hinzufügen</button></div>
+        <div id="faqEditor" class="cards-editor"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="media">
+        <div class="panel-head"><p class="eyebrow">Medien</p><h2>Bilder, Logo und Video.</h2><p>Pfad oder URL eintragen. Vorhandene Dateien bleiben unverändert.</p></div>
+        <div id="mediaEditor" class="editor-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="team">
+        <div class="panel-head"><p class="eyebrow">Team</p><h2>Team-Bereich.</h2><p>Namen, Rollen, Kurztexte und Bilder verwalten.</p></div>
+        <div id="teamEditor" class="cards-editor"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="tools">
+        <div class="panel-head"><p class="eyebrow">Tools</p><h2>Preise und Kalkulator.</h2><p>Grundwerte für Preisberechnung und Anfahrt.</p></div>
+        <div id="toolsEditor" class="editor-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="design">
+        <div class="panel-head"><p class="eyebrow">Design</p><h2>Look & Feel.</h2><p>Akzentfarbe, Hintergrund und Schriftgewicht anpassen.</p></div>
+        <div id="designEditor" class="editor-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="contact">
+        <div class="panel-head"><p class="eyebrow">Kontakt</p><h2>Kontakt und Links.</h2><p>E-Mail, Telefon, Region und externe Links verwalten.</p></div>
+        <div id="contactEditor" class="editor-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="private">
+        <div class="panel-head"><p class="eyebrow">Intern</p><h2>Interne Notizen.</h2><p>Diese Notizen werden Besuchern nicht angezeigt.</p></div>
+        <div id="privateEditor" class="editor-list"></div>
+      </div>
+
+      <div class="admin-panel" data-panel="backup">
+        <div class="panel-head"><p class="eyebrow">Backup</p><h2>Import und Export.</h2><p>Für die Veröffentlichung site-config.json nach assets/data/site-config.json hochladen.</p></div>
+        <div class="backup-grid">
+          <button class="btn primary" id="downloadPublicBtn" type="button">site-config.json herunterladen</button>
+          <button class="btn ghost" id="downloadFullBtn" type="button">Vollbackup herunterladen</button>
+          <label class="import-box">Backup importieren <input id="importConfig" type="file" accept="application/json"></label>
+          <button class="btn ghost danger" id="resetBtn" type="button">Zurücksetzen</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="admin-preview">
+      <div class="preview-head">
+        <strong>Live Preview</strong>
+        <button id="refreshPreviewBtn" type="button">↻</button>
+      </div>
+      <iframe id="previewFrame" src="index.html" title="Website Vorschau"></iframe>
+    </aside>
+  </main>
+
+  <div class="admin-toast" id="adminToast"></div>
+  <script src="assets/js/admin.js?v=de20260710"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "version": 3,
+  "language": "de",
+  "enabled": true,
+  "sectionOrder": [
+    "hero",
+    "about",
+    "services",
+    "gallery",
+    "calculator",
+    "process",
+    "faq",
+    "contact"
+  ],
+  "hiddenSections": [],
+  "texts": {},
+  "services": [],
+  "benefits": [],
+  "team": [],
+  "faq": [],
+  "media": {
+    "logo": "assets/img/main-wallprint-logo.png",
+    "heroVideo": "assets/video/hero-video.mp4",
+    "heroPoster": "assets/img/mainwall-pics/mwp-wall-tropical.webp",
+    "gallery": [
+      {
+        "src": "assets/img/mainwall-pics/mwp-wall-abstract.webp",
+        "caption": "Künstlerische Wände",
+        "alt": "Abstrakter Wanddruck"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-acoustic-slate.webp",
+        "caption": "Akustikpaneele",
+        "alt": "Bedruckte Akustikpaneele"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-banner-artistic.webp",
+        "caption": "Stoffbanner",
+        "alt": "Künstlerischer Stoffbanner"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-wall-kindergarten.webp",
+        "caption": "Kreative Räume",
+        "alt": "Wanddruck für kreative Räume"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-leinwand-floral.webp",
+        "caption": "Leinwand",
+        "alt": "Floraler Leinwanddruck"
+      },
+      {
+        "src": "assets/img/mainwall-pics/mwp-textile-camouflage.webp",
+        "caption": "Textil & Stoff",
+        "alt": "Textiler Druck"
+      }
+    ]
+  },
+  "pricing": {
+    "baseRateEUR": 220,
+    "minArea": 2,
+    "newDesignEUR": 150,
+    "fastMultiplier": 1.18,
+    "freeDistanceKm": 50,
+    "extraKmRateEUR": 0.5
+  },
+  "contact": {
+    "email": "LAIITHTT81@GMAIL.COM",
+    "phone": "",
+    "city": "Frankfurt / Rhein-Main"
+  },
+  "social": {},
+  "design": {
+    "accent": "#abff00",
+    "bg": "#030604",
+    "fontWeight": "750"
+  }
+}
